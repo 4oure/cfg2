@@ -1,0 +1,1 @@
+x { HudChat { wide 200 } ChatInputLine { wide 200 } HudChatHistory { wide 200 } } 

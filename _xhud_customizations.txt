@@ -1,0 +1,24 @@
+x{ 
+ScoreboardMainBG { ypos 100 tall 302 } RedPlayerList { tall 259 } BluePlayerList { tall 259 } 
+HudChat { ypos r210 } 
+HudChat { tall 58 } ChatFiltersButton { ypos 45 } 
+BuildingStatusAnchor { ypos 105 } 
+HealthBarLowHealth { ypos -68 } 
+HudPlayerClass { wide 500 } 
+FriendsContainer { visible 0 } 
+TeamIndicator { visible 0 } 
+UberTimerBG { visible 0 } UberTimer { visible 0 } 
+Speed1 { visible 1 image replay/thumbnails/speedo/2dspeed1 } Speed10 { visible 1 image replay/thumbnails/speedo/2dspeed2 } Speed100 { visible 1 image replay/thumbnails/speedo/2dspeed3 } Speed1000 { visible 1 image replay/thumbnails/speedo/2dspeed4 } 
+DamageAccountValue { xpos c18 ypos c75+10 textAlignment east } 
+DamageAccountValue { fgcolor Red } 
+AmmoInClipMini { visible 0 } AmmoInClipMiniShadow { visible 0 } 
+TransparentViewmodel { visible 0 } 
+Hitmarker { visible 1 } 
+Hitmarker { fgcolor Red } 
+Hitmarker { labelText / } 
+Hitmarker { font CrosshairM1 } 
+XCrosshair { visible 0 } 
+XCrosshair { fgcolor White } 
+XCrosshair { labelText # } 
+XCrosshair { font CrosshairM0 } 
+} 

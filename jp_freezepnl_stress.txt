@@ -1,0 +1,1 @@
+#base ../custom/jofrehud-main/resource/ui/freezepanel_basic_killername.res 

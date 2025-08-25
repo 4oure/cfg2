@@ -1,0 +1,2 @@
+Resource/HudLayout.res { IHhitmarker { labeltext { } } 
+Resource/HudLayout.res { IHhitmarker { font hitmarkers19 } } 

@@ -1,0 +1,6 @@
+deerhud{ 
+DeerNod { visible 1 } PlayerStatusClassImage { xpos 10 } 
+TransparentViewmodelMask { visible 0 } 
+HudChat { xpos 10 ypos 265 } 
+BlurBG { visible 1 } DarkBG { visible 0 } 
+} 

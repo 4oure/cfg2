@@ -1,0 +1,16 @@
+recsettings 
+16v16sb 
+lowerchat 
+shortchat 
+upperbuilding 
+playermodelon 
+friendslistoff 
+teamindicatoroff 
+ubertimeroff 
+speedor2d 
+hitmarkeron 
+hitmarkerred 
+hitmarker3 
+hitmarkerm1 
+hitmarkermedium 
+hitmarkeroutlineon 

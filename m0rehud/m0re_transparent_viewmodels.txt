@@ -1,0 +1,1 @@
+#base ../../custom/m0rehud/resource/ui/customizations/transparent_viewmodels/transparent_viewmodels.res 
